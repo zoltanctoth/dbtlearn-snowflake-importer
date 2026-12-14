@@ -14,7 +14,7 @@ dependencies = [
     "watchdog==7.1.0",
     # Security fixes for transitive dependencies
     "urllib3==2.8.0",
-    "filelock==4.2.9",
+    "filelock==4.5.3",
     "gitpython==3.2.1",
     "pillow==13.0.0",
     "pygments==2.21.0",
